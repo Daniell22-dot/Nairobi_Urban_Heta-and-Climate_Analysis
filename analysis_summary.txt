@@ -1,0 +1,14 @@
+Nairobi Solar Potential Analysis
+================================
+
+Analysis Date: 20448 
+
+Key Findings:
+-------------
+Total buildings analyzed: 500 
+Total roof area: 128532 m²
+Average daily solar radiation: 5.28 kWh/m²
+Total annual solar potential: 44.61 MWh
+Equivalent to powering: 11152 homes
+Annual CO2 savings: 17843.9 tons
+Annual cost savings: KSh 892,194,950 
